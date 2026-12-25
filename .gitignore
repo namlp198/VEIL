@@ -4,3 +4,6 @@ obj/
 .vs/
 TestResults/
 dist/
+
+# Local build output (foundations/docs/RELEASE-BUILDS.md)
+outputs/temporary/
