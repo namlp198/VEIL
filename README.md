@@ -87,3 +87,12 @@ Emergency Recovery is `Ctrl+Alt+Esc`; `Ctrl+C` in the console also tears everyth
 - Version: 1.0
 - Baseline date: 2026-11-13
 - Changes to platform support, security boundary, or overlay behavior require an Architecture Decision Record (ADR).
+
+## Build and run
+
+```bash
+dotnet build VEIL.slnx
+dotnet test tests/VEIL.UnitTests
+```
+
+Đóng gói Windows: xem `installers/windows/README.md`.
